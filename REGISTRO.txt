@@ -6,3 +6,12 @@ Situação na data: dados do teste ainda não abertos
 SHA-256 do plano:     e461e53cde55d13389e95d17c6cc4219f52badf7dd452846bf4e015e9d1b6963
 SHA-256 do manifesto: 3e36d196815a2b2d7de8f276147d6852d1ac0714e3e6ad5fa556ec129118fa63
 Commit do repositório privado: 049d8db02b688421c22369056ac2945ea19b2132
+
+---
+Registro V2 (substitui o plano V1.1)
+Data declarada: 2026-12-31
+Situação na data: vídeos do teste ainda não abertos; curvas do segundo conjunto lidas só por programa, sem ver valores por neurônio
+
+SHA-256 do plano V2:     3418fd99b44ffe827fcfa978912707f0bf0514e71525efcdb3062376a5e9c86c
+SHA-256 do manifesto V2: cbed4293f8ade0e6a85fdab4fe1d354676885f9068e13a713f266fdb6926ffbe
+Commit do repositório privado: 485fec07dbae7af0be8e7db12825776d8c6a659e
