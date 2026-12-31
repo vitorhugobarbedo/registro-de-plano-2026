@@ -1,0 +1,8 @@
+Registro de plano de análise
+Autor: Vitor Hugo Barbedo (ORCID 0000-0001-7733-1260)
+Data declarada: 2026-12-31
+Situação na data: dados do teste ainda não abertos
+
+SHA-256 do plano:     e461e53cde55d13389e95d17c6cc4219f52badf7dd452846bf4e015e9d1b6963
+SHA-256 do manifesto: 3e36d196815a2b2d7de8f276147d6852d1ac0714e3e6ad5fa556ec129118fa63
+Commit do repositório privado: 049d8db02b688421c22369056ac2945ea19b2132
