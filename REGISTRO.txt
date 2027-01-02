@@ -15,3 +15,12 @@ Situação na data: vídeos do teste ainda não abertos; curvas do segundo conju
 SHA-256 do plano V2:     3418fd99b44ffe827fcfa978912707f0bf0514e71525efcdb3062376a5e9c86c
 SHA-256 do manifesto V2: cbed4293f8ade0e6a85fdab4fe1d354676885f9068e13a713f266fdb6926ffbe
 Commit do repositório privado: 485fec07dbae7af0be8e7db12825776d8c6a659e
+
+---
+Registro do terceiro circuito, plano V4 (teste separado; não substitui o plano V2)
+Data declarada: 2027-01-02
+Situação na data: nenhum valor de resposta visto
+
+SHA-256 do plano:     89d83fd83813c8634cc76970dd482e859f30b6fe17b98838b792633bf794e301
+SHA-256 do manifesto: 4248b81daee8a2283935920a5c762813c54b654f67bd115542155fb7516e171d
+Commit do repositório privado: 8f89cc50e49216162fcaf30bbaa7a4626cfa78df
